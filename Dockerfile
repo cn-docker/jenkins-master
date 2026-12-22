@@ -1,4 +1,4 @@
-FROM jenkins/jenkins:2.595-alpine
+FROM jenkins/jenkins:2.596-alpine
 LABEL maintainer="CN Services <noninojulian@gmail.com>"
 
 # Install Plugins
